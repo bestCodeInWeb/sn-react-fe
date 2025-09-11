@@ -1,7 +1,10 @@
 import { configureStore } from '@reduxjs/toolkit';
+import alertSlice from './alertSlice';
 
 export const store = configureStore({
-  reducer: {}
+  reducer: {
+    alert: alertSlice,
+  }
 });
 
 export type RootState = ReturnType<typeof store.getState>;

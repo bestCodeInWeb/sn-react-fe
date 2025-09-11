@@ -1,5 +1,7 @@
+import MainLayout from "../components/layouts/MainLayout";
+
 const CreatePostPage = () => {
-  return <div>CreatePostPage</div>;
+  return <MainLayout>CreatePostPage</MainLayout>;
 };
 
 export default CreatePostPage;

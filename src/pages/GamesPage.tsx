@@ -1,5 +1,7 @@
+import MainLayout from "../components/layouts/MainLayout";
+
 const GamesPage = () => {
-  return <div>GamesPage</div>;
+  return <MainLayout>GamesPage</MainLayout>;
 };
 
 export default GamesPage;

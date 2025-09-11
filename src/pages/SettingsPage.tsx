@@ -1,5 +1,7 @@
+import MainLayout from "../components/layouts/MainLayout";
+
 const SettingsPage = () => {
-  return <div>SettingsPage</div>;
+  return <MainLayout>SettingsPage</MainLayout>;
 };
 
 export default SettingsPage;
